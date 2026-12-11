@@ -45,7 +45,10 @@ GROUP BY Region
 ORDER BY Total_Sales DESC;
 
 -- 10. Sales by sub-category
-SELECT Sub_Category, ROUND(SUM(Sales), 2) AS Total_Sales
+-- 10. Sales by sub-category
+SELECT
+    "Sub-Category",
+    ROUND(SUM(Sales), 2) AS Total_Sales
 FROM Superstore
-GROUP BY Sub_Category
+GROUP BY "Sub-Category"
 ORDER BY Total_Sales DESC;
