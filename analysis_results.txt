@@ -1,0 +1,29 @@
+SUPERSTORE SALES ANALYSIS – RESULTS
+
+Dataset: Sample Superstore
+Total records: 9,994
+
+OVERALL RESULTS
+Total Sales: $2,297,200.86
+Total Profit: $286,397.02
+Average Sales: $229.86
+Highest Sales: $22,638.48
+Lowest Sales: $0.444
+
+SALES BY CATEGORY
+Technology: $836,154.03
+Furniture: $741,999.80
+Office Supplies: $719,047.03
+
+SALES BY REGION
+West: $725,457.82
+East: $678,781.24
+Central: $501,239.89
+South: $391,721.91
+
+KEY FINDINGS
+1. Technology has the highest category sales.
+2. West has the highest regional sales.
+3. South has the lowest regional sales.
+
+Tools: SQL, SQLite, DB Browser for SQLite.
